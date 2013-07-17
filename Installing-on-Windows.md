@@ -6,7 +6,7 @@ The first step for installing gotk3 on Windows is to install [7zip](http://7-zip
 
 ### Install MinGW-w64
 
-The next step is to install [MinGW-w64](http://mingw-w64.sourceforge.net/).  Download the installer from [here](http://sourceforge.net/projects/mingwbuilds/files/host-windows/releases/).  This installation is tested with version 4.7.0, but other recent builds may work as well.
+The next step is to install [MinGW-w64](http://mingw-w64.sourceforge.net/).  Download the installer from [here](http://sourceforge.net/projects/mingwbuilds/files/host-windows/releases/).  These instructions are tested with version 4.7.0, but other recent builds may work as well.
 
 ### Install git
 
