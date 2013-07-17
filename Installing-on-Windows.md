@@ -78,6 +78,8 @@ If the above steps were successful, you should be able to use pkg-config from th
 pkg-config --cflags --libs gtk+-3.0
 `
 
+![pkg-config](https://opensource.conformal.com/wiki/images/5/53/gotk3_pkg-config.png)
+
 If the output looks correct, continue on to the next step.
 
 ### Go get gotk3
