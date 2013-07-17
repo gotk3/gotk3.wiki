@@ -52,7 +52,7 @@ sed -i.bak 's|/usr/x86_64-w64-mingw32/sys-root/mingw|C:/fedora|g' *.pc
 
 This will create backups of every pkg-config file (with a .bak suffix), and edit the files in place to use the correct paths.
 
-Finally, the pkg-config scripts from the libpng package must be modified a bit as the Fedora package symlinks libpng.pc to libpng15.pc.  As Windows does not support symlinks, the libpng.pc file is broken.  To fix this, from the git bash shell, run:
+Finally, the pkg-config scripts from the libpng package must be modified a bit more.  The Fedora package symlinks libpng.pc to libpng15.pc, and as Windows does not support symlinks, the libpng.pc file is broken.  To fix this, from the git bash shell, run:
 
 `
 cp libpng15.pc libpng.pc
