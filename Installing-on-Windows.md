@@ -94,4 +94,6 @@ If the above finished without outputting any errors, the install was successful.
 
 To be sure all the needed DLLs are installed, try running the examples provided as part of the gtk package.  Navigate to `$GOPATH/src/github.com/conformal/gotk3/gtk/examples/` and try building each example with `go build` and then running the generated .exe.  If all works fine, your gotk3 install should be ready for developing your own applications.
 
+![Grid Example](https://opensource.conformal.com/wiki/images/3/3a/gotk3_grid.png)
+
 Congratulations, you have successfully installed gotk3 on Windows.  Happy hacking!
