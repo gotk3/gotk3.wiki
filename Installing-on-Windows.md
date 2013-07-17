@@ -76,12 +76,12 @@ Two additional variables must be set or modified.  Do these in the Systems Varia
 If the above steps were successful, you should be able to use pkg-config from the command line to get a meaningful set of compiler flags.  From a git bash shell, run:
 
 `
-pkg-config --cflags --libs gtk+-3.0`
+pkg-config --cflags --libs gtk+-3.0
 `
 
 If the output looks correct, continue on to the next step.
 
-# Go get gotk3
+### Go get gotk3
 
 With a compiler toolchain (MinGW-w64) and GTK with all dependencies installed, your should have a working build environment to install gotk3.  From git bash, run:
 
@@ -91,7 +91,7 @@ go get github.com/conformal/gotk3/gtk
 
 If the above finished without outputting any errors, the install was successful.
 
-# Try an example
+### Try an example
 
 To be sure all the needed DLLs are installed, try running the examples provided as part of the gtk package.  Navigate to `$GOPATH/src/github.com/conformal/gotk3/gtk/examples/` and try building each example with `go build` and then running the generated .exe.  If all works fine, your gotk3 install should be ready for developing your own applications.
 
