@@ -1,8 +1,8 @@
 Installing gotk3 on Windows will likely be a bit more involved than other Unix(-like) environments since GTK is probably not already installed.  These instructions, tested on a 64-bit Windows 7 installation, detail how to set up a build environment to install and use gotk3 from a base Windows installation.
 
-### Install 7zip
+### Install 7-zip
 
-The first step for installing gotk3 on Windows is to install [7zip](http://7-zip.org/download.html) as it is needed to extract the RPM packages for GTK and dependencies later.
+The first step for installing gotk3 on Windows is to install [7-zip](http://7-zip.org/download.html) as it is needed to extract the RPM packages for GTK and dependencies later.
 
 ### Install MinGW-w64
 
@@ -66,7 +66,7 @@ Several environmental variables must be set.  First of all, if `GOPATH` is not a
 mkdir -p ~/src/go
 `
 
-From the Start Menu, right click Computer, and select Properties.  Click the `Change settings` link, and in the System Properties window that opens, select the Advanced tab.  At the bottom will be a button labeled 'Environmental Variables...'.  Click this.  If your `GOPATH` is not already set, under the user variables section, click New.  In the dialog that opens, enter `GOPATH` for the variable name, and `%USERPROFILE%\src\go` for the value.
+From the Start Menu, right click Computer, and select Properties.  Click the 'Change settings' link, and in the System Properties window that opens, select the Advanced tab.  At the bottom will be a button labeled 'Environmental Variables...'.  Click this.  If your `GOPATH` is not already set, under the user variables section, click New.  In the dialog that opens, enter `GOPATH` for the variable name, and `%USERPROFILE%\src\go` for the value.
 
 Two additional variables must be set or modified.  Do these in the Systems Variables section below.  Set the variable `CC` to `x86_64-w64-mingw32-gcc`, and append the string `;C:\fedora\bin` to the `Path` variable (the semicolon is to delimit the path from previous paths).  Close and reopen all cmd.exe or git shell windows for the new environmental variable changes to take effect.
 
@@ -84,7 +84,7 @@ If the output looks correct, continue on to the next step.
 
 ### Go get gotk3
 
-With a compiler toolchain (MinGW-w64) and GTK with all dependencies installed, your should have a working build environment to install gotk3.  From git bash, run:
+With a compiler toolchain (MinGW-w64), pkg-config, and GTK with all dependencies installed, you should finally have a working build environment to install gotk3.  From git bash, run:
 
 `
 go get github.com/conformal/gotk3/gtk
