@@ -35,7 +35,7 @@ gotk3 on Windows was tested and compiled using [Fedora Core 19 mingw64 packages]
 
 Double check to be sure you have downloaded the mingw64 packages.  mingw32 packages will not work.
 
-After each package has been downloaded, create the directory C:\fedora\ where these files will be exracted to.  In the directory where you downloaded the above packages, right click on a RPM and select "7-Zip -> Open archive".  This will open and let you browse the RPM in 7-Zip.  Use the 7-Zip browser to navigate to 
+After each package has been downloaded, create the directory `C:\fedora\` where these files will be exracted to.  In the directory where you downloaded the above packages, right click on a RPM and select "7-Zip -> Open archive".  This will open and let you browse the RPM in 7-Zip.  Use the 7-Zip browser to navigate to 
 `mingw64-pkgname-version.fc19.noarch.cpio\.\usr\x86_64-w64-mingw32\sys-root\mingw\`.  You should see several directories that look like they came from the root directory of a Unix (`bin`, `include`, `lib`, `share`, etc.).  Copy these folders to `C:\fedora\`.  Repeat this process for each RPM you downloaded.  When Windows prompts whether to merge the folders, check the box to perform this for all items, and click Yes.
 
 ### Install pkg-config
