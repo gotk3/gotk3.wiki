@@ -1,4 +1,4 @@
-Installing gotk3 on Windows will likely be a bit more involved than other Unix(-like) environments since GTK is probably not already installed.  These instructions, tested on a 64-bit Windows 7 installation, detail how to set up a build environment to install and use gotk3 from a base Windows installation.
+Installing gotk3 on Windows will likely be a bit more involved than Unix(-like) environments since GTK is probably not already installed.  These instructions, tested on a 64-bit Windows 7 installation, detail how to set up a build environment to install and use gotk3 from a base Windows installation.
 
 ### Install 7-zip
 
