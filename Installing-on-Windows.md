@@ -66,7 +66,7 @@ Several environment variables must be set.  First of all, if `GOPATH` is not alr
 mkdir -p ~/src/go
 `
 
-From the Start Menu, right click Computer, and select Properties.  Click the 'Change settings' link, and in the System Properties window that opens, select the Advanced tab.  At the bottom will be a button labeled 'Environmental Variables...'.  Click this.  If your `GOPATH` is not already set, under the user variables section, click New.  In the dialog that opens, enter `GOPATH` for the variable name, and `%USERPROFILE%\src\go` for the value.
+From the Start Menu, right click Computer, and select Properties.  Click the 'Change settings' link, and in the System Properties window that opens, select the Advanced tab.  At the bottom will be a button labeled 'Environment Variables...'.  Click this.  If your `GOPATH` is not already set, under the user variables section, click New.  In the dialog that opens, enter `GOPATH` for the variable name, and `%USERPROFILE%\src\go` for the value.
 
 Two additional variables must be set or modified.  Do these in the Systems Variables section below.  Set the variable `CC` to `x86_64-w64-mingw32-gcc`, and append the string `;C:\fedora\bin` to the `Path` variable (the semicolon is to delimit the path from previous paths).  Close and reopen all cmd.exe or git shell windows for the new environment variable changes to take effect.
 
