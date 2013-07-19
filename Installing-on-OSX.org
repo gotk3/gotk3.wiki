@@ -6,7 +6,9 @@ In either case, you must have a recent version (1.1 or later) of go installed an
 
 When building to use X11, you must have the X11 version of gtk installed.  The simplest way is to use a package manager such as [[http://www.macports.org/][MacPorts]].  Using MacPorts, one can install gtk3 with the command:
 
+#+BEGIN_EXAMPLE
  sudo port install gtk3
+#+END_EXAMPLE
 
 That should install all the required dependencies.  You can then simply install gotk3 in the usual go way:
 
