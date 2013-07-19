@@ -4,6 +4,15 @@ In either case, you must have a recent version (1.1 or later) of go installed an
 
 *** X11
 
-When building to use X11, you must have the X11 version of gtk installed.  The simplest way is to use a package manager such as [[http://www.macports.org/][MacPorts]]
+When building to use X11, you must have the X11 version of gtk installed.  The simplest way is to use a package manager such as [[http://www.macports.org/][MacPorts]].  Using MacPorts, one can install gtk3 with the command:
+
+ sudo port install gtk3
+
+That should install all the required dependencies.  You can then simply install gotk3 in the usual go way:
+
+ go get github.com/conformal/gotk3/gtk
 
 *** OSX Native
+
+Building native Mac apps requires a few more steps.  The Gnome project provides a tool, jhbuild which simplifies this somewhat although there are still a few steps needed.
+
