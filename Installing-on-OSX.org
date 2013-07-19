@@ -18,15 +18,27 @@ Building native Mac apps requires a few more steps.  The Gnome project provides 
 
 curl https://git.gnome.org/browse/gtk-osx/plain/gtk-osx-build-setup.sh \
 -o gtk-osx-build-setup.sh
+
 sh gtk-osx-build-setup.sh
+
 alias jhbuild="PATH=$HOME/gtk/bin:$PATH ~/.local/bin/jhbuild"
+
 jhbuild bootstrap
+
 jhbuild build meta-gtk-osx-bootstrap                                                        
+
 jhbuild build meta-gtk-osx-core
+
 jhbuild build meta-gtk-osx-gtk3                                                        
+
 jhbuild shell                                                                       
+
 go get github.com/conformal/gotk3/gtk                                                    
+
 exit                                                                               
+
 cd $GOPATH/src/github.com/conformal/gotk3/gtk/examples/simple
+
 go build                                                                            
+
 ./simple
