@@ -18,7 +18,7 @@ That should install all the required dependencies.  You can then simply install 
 
 *** OSX Native
 
-Building native Mac apps requires a few more steps.  The Gnome project provides a tool, jhbuild which simplifies this somewhat although there are still a few steps needed.  It is very important that you do not have macports, fink, homebrew, or any other package manager (or its pacakges) in your path while building gtk+ for the mac.  Once you have built and installed it, you can have them in your path again without a problem while building things and using gotk3.  In the case of MacPorts, I commented out the line:
+Building native Mac apps requires a few more steps.  The Gnome project provides a tool, jhbuild, which simplifies this somewhat although there are still a few steps needed.  It is very important that you do not have macports, fink, homebrew, or any other package manager (or its pacakges) in your path while building gtk+ for the mac.  Once you have built and installed it, you can have them in your path again without a problem while building things and using gotk3.  In the case of MacPorts, I commented out the line:
 
 #+BEGIN_EXAMPLE
 export PATH=/opt/local/bin:/opt/local/sbin:$PATH
