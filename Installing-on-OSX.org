@@ -46,27 +46,27 @@ Install gtk+3 and all the required dependencies:
 #+BEGIN_EXAMPLE
 jhbuild bootstrap
 
-jhbuild build meta-gtk-osx-bootstrap                                                        
+jhbuild build meta-gtk-osx-bootstrap
 
 jhbuild build meta-gtk-osx-core
 
-jhbuild build meta-gtk-osx-gtk3                                                        
+jhbuild build meta-gtk-osx-gtk3
 #+END_EXAMPLE
 
 jhbuild can temporarily setup the environment for your shell to make sure all the paths are correct.  You will only need this when you initially build the gotk3 library.
 #+BEGIN_EXAMPLE
-jhbuild shell                                                                       
+jhbuild shell
 
-go get github.com/conformal/gotk3/gtk                                                    
+go get github.com/conformal/gotk3/gtk
 
-exit                                                                               
+exit
 #+END_EXAMPLE
 
 You can now go back to your normal environment.  It might be a good idea to build some of the samples provided to make sure everything works and to get some idea of what you can do:
 #+BEGIN_EXAMPLE
 cd $GOPATH/src/github.com/conformal/gotk3/gtk/examples/simple
 
-go build                                                                            
+go build
 
 ./simple
 #+END_EXAMPLE
