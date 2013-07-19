@@ -70,3 +70,5 @@ go build
 
 ./simple
 #+END_EXAMPLE
+
+[[https://opensource.conformal.com/wiki/images/d/dc/osx_gotk3_small.png]]
