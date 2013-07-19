@@ -18,16 +18,32 @@ That should install all the required dependencies.  You can then simply install 
 
 *** OSX Native
 
-Building native Mac apps requires a few more steps.  The Gnome project provides a tool, jhbuild which simplifies this somewhat although there are still a few steps needed.
+Building native Mac apps requires a few more steps.  The Gnome project provides a tool, jhbuild which simplifies this somewhat although there are still a few steps needed.  It is very important that you do not have macports, fink, homebrew, or any other package manager (or its pacakges) in your path while building gtk+ for the mac.  Once you have built and installed it, you can have them in your path again without a problem while building things and using gotk3.  In the case of MacPorts, I commented out the line:
 
+#+BEGIN_EXAMPLE
+export PATH=/opt/local/bin:/opt/local/sbin:$PATH
+#+END_EXAMPLE
+
+from my .profile an then logged out and back in before building.  Once finished building gtk, I put the line back in to allow me to work normally.
+
+Download the build script from gnome.org:
 #+BEGIN_EXAMPLE
 curl https://git.gnome.org/browse/gtk-osx/plain/gtk-osx-build-setup.sh \
 -o gtk-osx-build-setup.sh
+#+END_EXAMPLE
 
+Run the script:
+#+BEGIN_EXAMPLE
 sh gtk-osx-build-setup.sh
+#+END_EXAMPLE
 
+Assuming you are using bash (the default in OSX), you can set this alias to help use jhbuild
+#+BEGIN_EXAMPLE
 alias jhbuild="PATH=$HOME/gtk/bin:$PATH ~/.local/bin/jhbuild"
+#+END_EXAMPLE
 
+Install gtk+3 and all the required dependencies:
+#+BEGIN_EXAMPLE
 jhbuild bootstrap
 
 jhbuild build meta-gtk-osx-bootstrap                                                        
@@ -35,6 +51,7 @@ jhbuild build meta-gtk-osx-bootstrap
 jhbuild build meta-gtk-osx-core
 
 jhbuild build meta-gtk-osx-gtk3                                                        
+#+END_EXAMPLE
 
 jhbuild shell                                                                       
 
