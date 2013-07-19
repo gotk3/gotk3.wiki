@@ -1,0 +1,5 @@
+The are two ways to install gotk3 on OSX.  Users who prefer a more UNIX like system can install the first way and produce X11 apps.  Users who prefer Mac native apps can install using the second method and build Mac native (quartz) apps.
+
+* X11
+
+* OSX Native
