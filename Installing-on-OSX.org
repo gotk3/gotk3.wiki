@@ -53,6 +53,7 @@ jhbuild build meta-gtk-osx-core
 jhbuild build meta-gtk-osx-gtk3                                                        
 #+END_EXAMPLE
 
+#+BEGIN_EXAMPLE
 jhbuild shell                                                                       
 
 go get github.com/conformal/gotk3/gtk                                                    
