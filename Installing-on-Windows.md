@@ -21,7 +21,6 @@ gotk3 on Windows was tested and compiled using [Fedora Core 20 mingw64 packages]
 * expat
 * fontconfig
 * freetype
-* gcc
 * gdk-pixbuf
 * gettext
 * glib2
