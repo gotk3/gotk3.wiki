@@ -8,7 +8,10 @@ $ sudo apt-get install libglib2.0-dev
 ```
 
 ### Fedora
-?
-
+```bash
+$ sudo rpm --install gtk3-devel
+$ sudo rpm --install cairo-devel
+$ sudo rpm --install glib-devel
+```
 ### Arch
 ?
