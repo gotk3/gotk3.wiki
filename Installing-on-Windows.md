@@ -91,14 +91,14 @@ If the output looks correct, continue on to the next step.
 With a compiler toolchain (MinGW-w64), pkg-config, and GTK with all dependencies installed, you should finally have a working build environment to install gotk3.  From git bash, run:
 
 `
-go get github.com/conformal/gotk3/gtk
+go get github.com/gotk3/gotk3/gtk
 `
 
 If the above finished without outputting any errors, the install was successful.
 
 ### Try an example
 
-To be sure all the needed DLLs are installed, try running the examples provided as part of the gtk package.  Navigate to `$GOPATH/src/github.com/conformal/gotk3/gtk/examples/` and try building each example with `go build` and then running the generated .exe.  If all works fine, your gotk3 install should be ready for developing your own applications.
+To be sure all the needed DLLs are installed, try running the examples provided as part of the gtk package.  Navigate to `$GOPATH/src/github.com/gotk3/gotk3-examples/gtk-examples` and try building each example with `go build` and then running the generated .exe.  If all works fine, your gotk3 install should be ready for developing your own applications.
 
 ![Grid Example](gotk3_grid.png)
 
