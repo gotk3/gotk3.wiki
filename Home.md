@@ -9,15 +9,27 @@ The gtk package requires the cairo, glib, and gdk packages as
 dependencies, so only one `go get` is necessary for complete
 installation.
 
-The build process uses the tagging scheme gtk_MAJOR_MINOR to specify a
-build targeting any particular GTK version (for example, gtk_3_10).
-Building with no tags defaults to targeting the latest supported GTK
-release (3.16).
-
 To install gotk3 targeting the latest GTK version:
 
 ```bash
 $ go get github.com/gotk3/gotk3/gtk
+```
+
+**NOTE:** The build process uses the tagging scheme gtk_MAJOR_MINOR to specify a
+build targeting any particular GTK version (for example, `gtk_3_10`).
+Building with no tags defaults to targeting the latest supported GTK
+release (3.16).
+
+To install gotk3 targeting your version of GTK:
+
+```bash
+$ go get -tags gtk_X_XX github.com/gotk3/gotk3/gtk
+```
+
+To rebuild the package for another GTK version:
+
+```bash
+$ go install -tags gtk_X_XX github.com/gotk3/gotk3/gtk
 ```
 
 ### Installation instructions
