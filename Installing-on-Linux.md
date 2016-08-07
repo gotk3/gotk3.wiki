@@ -14,4 +14,5 @@ $ sudo rpm --install cairo-devel
 $ sudo rpm --install glib-devel
 ```
 ### Arch
-?
+
+There's already source codes in binary packages. So, by installing gtk3 you are also getting dev-part of it.
