@@ -13,7 +13,6 @@ Build gotk3 (This might build stuff in your `/usr/x86_64-w64-mingw32` path, so t
 PKG_CONFIG_PATH=/usr/x86_64-w64-mingw32/lib/pkgconfig \
 CGO_ENABLED=1 \
 CC=x86_64-w64-mingw32-cc \
-CXX=x86_64-w64-mingw32-c++ \
 GOOS=windows \
 GOARCH=amd64 \
 go install github.com/gotk3/gotk3/gtk
@@ -23,7 +22,6 @@ Finally, cross-compile your app:
 ```
 CGO_ENABLED=1 \
 CC=x86_64-w64-mingw32-cc \
-CXX=x86_64-w64-mingw32-c++ \
 GOOS=windows \
 GOARCH=amd64 \
 go build
