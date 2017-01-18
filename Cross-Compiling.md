@@ -24,9 +24,11 @@ CGO_ENABLED=1 \
 CC=x86_64-w64-mingw32-cc \
 GOOS=windows \
 GOARCH=amd64 \
-go build
+go build -ldflags -H=windowsgui
 ```
 You should now find the .exe in the project directory.
+
+If you do need a CMD window with your app's GUI (e.g. for easier user-side debugging), remove the `-ldflags -H=windowsgui` option.
 
 
 ### Deployment
