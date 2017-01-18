@@ -1,4 +1,5 @@
 ## From Linux for Windows 64 Bit
+(You should be able to compile for 32 bit by replacing all occurrences of `x86_64` with `i686` or something to that effect.)
 
 ### Compilation
 
