@@ -14,3 +14,7 @@ $ sudo rpm --install glib-devel
 ### Arch
 
 There's already source codes in binary packages. So, by installing gtk3 you are also getting dev-part of it.
+
+### Solus
+
+    sudo eopkg it libgtk-3-devel libcairo-devel
