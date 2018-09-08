@@ -28,7 +28,7 @@ from my .profile an then logged out and back in before building.  Once finished 
 
 Download the build script from gnome.org:
 #+BEGIN_EXAMPLE
-curl https://git.gnome.org/browse/gtk-osx/plain/gtk-osx-build-setup.sh \
+curl https://gitlab.gnome.org/GNOME/gtk-osx/raw/master/gtk-osx-build-setup.sh \
 -o gtk-osx-build-setup.sh
 #+END_EXAMPLE
 
