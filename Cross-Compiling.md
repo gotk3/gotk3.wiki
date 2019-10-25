@@ -56,3 +56,12 @@ In Archlinux with an AUR-capable package manager like _yaourt_ installation of t
 
 `yaourt -S mingw-w64-gtk3`
 (This pulls a lot of dependencies and it all takes a while to build. You could optionally add the `--noconfirm` flag, but this is potentially dangerous. You should always skim the PKGBUILD before installation from AUR to make sure it's not malicious.)
+
+## Alternative build using containers
+Obtaining the mingw32 libraries if your distro doesn't package them can be a nightmare. On Arch, the AUR packages don't build properly and there are also security considerations - if you want to do CI you'd need to set up a custom cache, otherwise future updates could inject malware into your build. The aforementioned commands also might not work everywhere because different distro packages install the libs to different places on the filesystem.
+
+One alternative some users have used is cross-compiling from within a Linux container. Then you can use the container's package manager to install libs, etc. without changing your local system. As an added benefit, Fedora comes with a [wrapper](https://src.fedoraproject.org/rpms/mingw-nsiswrapper) to automatically generate an installer for Windows. Here is an example script that uses [Buildah](https://github.com/containers/buildah) to cross-compile a gotk3 program for Windows. You could also achieve this with a Dockerfile. Be sure to edit the variables at the top of the file before running it: 
+
+[winbuild.sh](https://gist.github.com/wrycode/581989a06cd9f96c1f65cd31947c809c)
+
+If you need more control over the `nsiswrapper` part, you can run it once without the --run flag, save the resulting installer.nsi file, and edit it to your liking (you can customize things like the program name in Windows, storage location, icon, etc.). Then instead of the nsiswrapper command in the script you'd run `makensis installer.nsi`.
