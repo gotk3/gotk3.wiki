@@ -15,7 +15,7 @@ There's already source codes in binary packages. So, by installing gtk3 you are 
 
 ### Solus
 ```bash
-$ sudo eopkg it libgtk-3-devel #libcairo-devel
+$ sudo eopkg it libgtk-3-devel
 ```
 ### Clear Linux
 ```bash
