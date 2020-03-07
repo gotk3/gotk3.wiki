@@ -1,12 +1,4 @@
-The are two ways to install gotk3 on OSX.  Users who prefer a more UNIX like system can install the first way and produce X11 apps.  Users who prefer Mac native apps can install using the second method and build Mac native (quartz) apps.
-
-In either case, you must have a recent version (1.1 or later) of go installed and setup properly.
-
-*** X11
-
-When building to use X11, you must have the X11 version of gtk installed. You can easily install it with a package manager such as Homebrew or MacPorts.
-
-**** Homebrew
+** Homebrew
 
 If you are using [[https://brew.sh][Homebrew]], the following is all you need to do to get started developing:
 
@@ -15,11 +7,19 @@ If you are using [[https://brew.sh][Homebrew]], the following is all you need to
 % go get github.com/gotk3/gotk3/gtk
 #+END_EXAMPLE
 
+This will allow you to create native (Quartz) macOS apps:
+
 [[https://i.postimg.cc/vHqfZj87/Screen-Shot-2020-03-07-at-11-14-25.png]]
 
-**** MacPorts
+** MacPorts & From Source
 
-If you are using [[https://www.macports.org][MacPorts]], the following is all you need to do to get started developing:
+The are two ways to install gotk3 on OSX.  Users who prefer a more UNIX like system can install the first way and produce X11 apps.  Users who prefer Mac native apps can install using the second method and build Mac native (quartz) apps.
+
+In either case, you must have a recent version (1.1 or later) of go installed and setup properly.
+
+*** X11
+
+When building to use X11, you must have the X11 version of gtk installed. If you are using [[https://www.macports.org][MacPorts]], the following is all you need to do to get started developing:
 
 #+BEGIN_EXAMPLE
 % sudo port install gtk3
