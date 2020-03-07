@@ -11,9 +11,11 @@ When building to use X11, you must have the X11 version of gtk installed. You ca
 If you are using [[https://brew.sh][Homebrew]], the following is all you need to do to get started developing:
 
 #+BEGIN_EXAMPLE
-% brew install pkg-config gtk+3
+% brew install pkg-config gtk+3 adwaita-icon-theme
 % go get github.com/gotk3/gotk3/gtk
 #+END_EXAMPLE
+
+[[https://nx904.your-storageshare.de/s/qRMSMbrsxiaD9py/preview]]
 
 **** MacPorts
 
