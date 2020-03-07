@@ -33,8 +33,9 @@ $ go install -tags gtk_X_XX github.com/gotk3/gotk3/gtk
 ```
 
 ### Installation instructions
-[Windows](https://github.com/gotk3/gotk3/wiki/Installing-on-Windows)
-
-[OSX](https://github.com/gotk3/gotk3/wiki/Installing-on-OSX)
 
 [Linux](https://github.com/gotk3/gotk3/wiki/Installing-on-Linux)
+
+[macOS](https://github.com/gotk3/gotk3/wiki/Installing-on-macOS)
+
+[Windows](https://github.com/gotk3/gotk3/wiki/Installing-on-Windows)
