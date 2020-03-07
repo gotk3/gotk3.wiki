@@ -15,7 +15,7 @@ If you are using [[https://brew.sh][Homebrew]], the following is all you need to
 % go get github.com/gotk3/gotk3/gtk
 #+END_EXAMPLE
 
-[[https://i.postimg.cc/GmF7Ndx3/Screen-Shot-2020-03-07-at-11-09-53.png]]
+[[https://i.postimg.cc/vHqfZj87/Screen-Shot-2020-03-07-at-11-14-25.png]]
 
 **** MacPorts
 
