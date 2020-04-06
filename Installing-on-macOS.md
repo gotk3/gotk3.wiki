@@ -2,7 +2,7 @@ See [the official GTK instructions for macOS](https://www.gtk.org/docs/installat
 
 ## Homebrew
 
-If you are using (https://brew.sh)[Homebrew], the following is all you need to do to get started developing:
+If you are using [Homebrew](https://brew.sh), the following is all you need to do to get started developing:
 
 ```bash
 % brew install pkg-config gtk+3 adwaita-icon-theme
@@ -11,4 +11,4 @@ If you are using (https://brew.sh)[Homebrew], the following is all you need to d
 
 This will allow you to create native (Quartz) GTK apps on macOS:
 
-[https://i.postimg.cc/vHqfZj87/Screen-Shot-2020-03-07-at-11-14-25.png]
+![screenshot](https://i.postimg.cc/vHqfZj87/Screen-Shot-2020-03-07-at-11-14-25.png)
