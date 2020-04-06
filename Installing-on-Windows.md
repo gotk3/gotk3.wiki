@@ -6,7 +6,7 @@ If you haven't already, be sure to install [Git for Windows](http://git-scm.com/
 
 ## Installing MinGW
 
-The next step is to install [MinGW-w64](http://mingw-w64.sourceforge.net/).  The [official GTK instructions](https://www.gtk.org/download/windows.php) recommend using the [MSYS2 package manager](http://www.msys2.org/). 
+The next step is to install [MinGW-w64](http://mingw-w64.sourceforge.net/).  The [official GTK instructions](https://www.gtk.org/docs/installations/windows/) recommend using the [MSYS2 package manager](http://www.msys2.org/). 
 
 ## Install GTK and its dependencies
 
