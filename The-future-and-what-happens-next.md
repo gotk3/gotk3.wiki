@@ -27,7 +27,7 @@ The GTK team bundled it like this
 * Gio
 
 **third repository**
-* Pango _ -> contains also some cairo_
+* Pango _-> contains also some cairo_
 
 ### What do you think of that?
-Please send your suggestions and ideas to the Issue ... in the issue.
+Please send your suggestions and ideas to the [Issue 576](https://github.com/gotk3/gotk3/issues/576) in the issue.
