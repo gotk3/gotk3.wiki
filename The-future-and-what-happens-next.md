@@ -30,8 +30,6 @@ The GTK team bundled it like this
 * Pango _-> contains also some cairo_
 
 ## The next small steps
-* Completion of version 0.5 (https://github.com/gotk3/gotk3/milestone/2) with over 35 issues
-* Further development to version 0.5.x with new functions / bindings without breaking changes
 * Version 0.6 is expected to include major changes to support current trends and future gtk development
 
 
