@@ -65,3 +65,62 @@ One alternative some users have used is cross-compiling from within a Linux cont
 [winbuild.sh](https://gist.github.com/wrycode/581989a06cd9f96c1f65cd31947c809c)
 
 If you need more control over the `nsiswrapper` part, you can run it once without the --run flag, save the resulting installer.nsi file, and edit it to your liking (you can customize things like the program name in Windows, storage location, icon, etc.). Then instead of the nsiswrapper command in the script you'd run `makensis installer.nsi`.
+
+### Using docker:
+* Install docker on your current desktop.
+```
+sudo docker run -it fedora /bin/bash
+```
+* Install mingw on fedora
+```
+yum install mingw64-gtk3 go glib2-devel
+```
+* Fix some errors:
+```
+bash -c "sed -i -e 's/-Wl,-luuid/-luuid/g' /usr/x86_64-w64-mingw32/sys-root/mingw/lib/pkgconfig/gdk-3.0.pc"
+```
+
+```
+cd root
+```
+```
+mkdir go
+```
+```
+cd go
+```
+```
+mkdir src pkg bin
+```
+```
+cd src
+```
+* Now you can configure git in this container to clone your repo or move or otherwise download it.
+* cd to your program.
+* Setup PKG and Gotk3, this will take about 8 minutes.
+```
+PKG_CONFIG_PATH=/usr/x86_64-w64-mingw32/sys-root/mingw/lib/pkgconfig CGO_ENABLED=1 CC=x86_64-w64-mingw32-gcc GOOS=windows GOARCH=amd64 go install -v github.com/gotk3/gotk3/gtk`
+```
+```
+CGO_ENABLED=1 CC=x86_64-w64-mingw32-gcc GOOS=windows GOARCH=amd64 go build -ldflags -H=windowsgui
+```
+* Copy GTK Libs to your program.
+```
+yes | cp -r /usr/x86_64-w64-mingw32/sys-root/mingw/* .
+```
+* Change to other shell
+* Get image id from current container
+```
+sudo docker ps -alq
+```
+* Copy your program from container to your machine.
+```
+sudo docker cp <replace-with-your-image-id>:/root/go/src/path-to-your-program/ Destination-to-copy/
+```
+
+Attention:
+to run in windows install [GTK-for-Windows-Runtime-Environment-Installer](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer), and after that you're able to run your program.
+
+Thanks Tom Schoonjans and Ghost. [Original Post](https://github.com/gotk3/gotk3/issues/432).
+
+
