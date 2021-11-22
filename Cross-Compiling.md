@@ -66,7 +66,7 @@ One alternative some users have used is cross-compiling from within a Linux cont
 
 If you need more control over the `nsiswrapper` part, you can run it once without the --run flag, save the resulting installer.nsi file, and edit it to your liking (you can customize things like the program name in Windows, storage location, icon, etc.). Then instead of the nsiswrapper command in the script you'd run `makensis installer.nsi`.
 
-### Using docker:
+### Using docker
 * Install docker on your current desktop.
 * Run container:
 ```
