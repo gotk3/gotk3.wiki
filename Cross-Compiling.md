@@ -68,6 +68,7 @@ If you need more control over the `nsiswrapper` part, you can run it once withou
 
 ### Using docker:
 * Install docker on your current desktop.
+* Run container:
 ```
 sudo docker run -it fedora /bin/bash
 ```
