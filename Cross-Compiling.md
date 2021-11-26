@@ -120,7 +120,7 @@ sudo docker cp <replace-with-your-image-id>:/root/go/src/path-to-your-program/ D
 ```
 
 Attention:
-to run in windows install [GTK-for-Windows-Runtime-Environment-Installer](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer), and after that you're able to run your program.
+to run on windows install [GTK-for-Windows-Runtime-Environment-Installer](https://github.com/tschoonj/GTK-for-Windows-Runtime-Environment-Installer), and after that you're able to run your program.
 
 Thanks Tom Schoonjans and Ghost. [Original Post](https://github.com/gotk3/gotk3/issues/432).
 
